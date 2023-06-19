@@ -2,7 +2,7 @@
 I've heard some rumors of a kind of super melon.  Its supposed to be created by grafting a melon onto a pumpkin slab.  I'm sure that's all nonsense though.  I mean, you'd need some kind of high voltage spark to bring it to life and I have no idea where you could get that ...
 <details>
 <summary>
-### How to create frankenmelon
+<b> How to create frankenmelon </b>
 </summary>
 
 Place a single pumpkin slab on the ground, then place a melon slab on top of it to get an unlit frankenmelon  
