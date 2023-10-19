@@ -5,9 +5,9 @@ Welcome to the Melon-slabs wiki!
 [Juicer](https://github.com/ITotallyExist/Melon-slabs/wiki/Juicer)  
   
 ### Spoilery Wiki Pages:
-[Frankenmelon](https://github.com/ITotallyExist/Melon-slabs/wiki/Frankenmelon-%5BSpoilers%5D)
-[Tortured Soul](https://github.com/ITotallyExist/Melon-slabs/wiki/Tortured-Soul-%5BSpoilers%5D)
-[Tortured Phantom](https://github.com/ITotallyExist/Melon-slabs/wiki/Tortured-Phantoms-%5BSpoilers%5D)
+[Frankenmelon](https://github.com/ITotallyExist/Melon-slabs/wiki/Frankenmelon-%5BSpoilers%5D)  
+[Tortured Soul](https://github.com/ITotallyExist/Melon-slabs/wiki/Tortured-Soul-%5BSpoilers%5D)  
+[Tortured Phantom](https://github.com/ITotallyExist/Melon-slabs/wiki/Tortured-Phantoms-%5BSpoilers%5D)  
 
 ### Other Useful Links:
 [Discord Server](https://discord.gg/HFp9pYVU4V)  
