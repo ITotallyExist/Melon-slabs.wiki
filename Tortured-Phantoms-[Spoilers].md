@@ -5,7 +5,7 @@
 </summary>  
   
 # Spawning
-Spawned by throwing a tortured soul item.  On collision, it will break, spawning 1-3 tortured phantoms.
+Spawned by throwing a (tortured soul)[https://github.com/ITotallyExist/Melon-slabs/wiki/Tortured-Soul-%5BSpoilers%5D] item.  On collision, it will break, spawning 1-3 tortured phantoms.
   
 Tortured phantoms will not spawn in creative mode
 
