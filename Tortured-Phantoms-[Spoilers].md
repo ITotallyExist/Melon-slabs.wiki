@@ -1,5 +1,4 @@
-<img src="https://github.com/ITotallyExist/Melon-slabs/assets/28985368/99892c46-acfb-43e4-a990-efe0a44e1602" width="100px" height="100px">
-![Image of a tortured phantom in flight](https://github.com/ITotallyExist/Melon-slabs/assets/28985368/99892c46-acfb-43e4-a990-efe0a44e1602)
+![Image of a tortured phantom in flight](https://github.com/ITotallyExist/Melon-slabs/blob/main/promotional/tortured_phantom_scaled.png?raw=true)
 
 # Spawning
 Spawned by throwing a tortured soul item.  On collision, it will break, spawning 1-3 tortured phantoms.
