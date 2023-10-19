@@ -11,3 +11,14 @@ To light it, wait for a thunderstorm and either:
 * Place a lightning rod on top of the unlit frankenmelon and wiat
 
 </details>
+
+<summary>
+<b> Murder</b>
+</summary>
+
+Murder a [frankenmelon](https://github.com/ITotallyExist/Melon-slabs/wiki/Frankenmelon-%5BSpoilers%5D) with a [juicer](https://github.com/ITotallyExist/Melon-slabs/wiki/Juicer) to create a [tortured soul](https://github.com/ITotallyExist/Melon-slabs/wiki/Tortured-Soul-%5BSpoilers%5D)
+
+</details>
+
+
+
