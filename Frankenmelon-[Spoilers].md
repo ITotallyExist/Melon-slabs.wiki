@@ -11,6 +11,7 @@ To light it, wait for a thunderstorm and either:
 * Place a lightning rod on top of the unlit frankenmelon and wiat
 
 </details>
+<details>
 
 <summary>
 <b> Murder</b>
