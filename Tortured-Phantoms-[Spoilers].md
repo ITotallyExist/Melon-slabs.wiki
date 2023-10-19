@@ -2,7 +2,8 @@
 <details>
 <summary>
 <b> Spoilers </b>
-</summary>
+</summary>  
+  
 # Spawning
 Spawned by throwing a tortured soul item.  On collision, it will break, spawning 1-3 tortured phantoms.
   
